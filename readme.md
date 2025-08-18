@@ -53,7 +53,7 @@ A dual line chart comparing how many **movies** and **TV shows** were released e
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/Netflix_Data_Visualisation.git
+   git clone https://github.com/arifekbalrashid/Netflix_Data_Visualisation.git
    cd Netflix_Data_Visualisation
 2. Install the required libraries: 
    pip install pandas matplotlib
